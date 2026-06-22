@@ -1,0 +1,6 @@
+services:
+  backend:
+    build: ./backend
+    container_name: resume-rag-job-matcher-backend
+    ports:
+      - "8000:8000"

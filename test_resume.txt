@@ -1,0 +1,1 @@
+M Praveen Kumar is a software developer with experience in Python, SQL, React, FastAPI, Docker, Git, machine learning, data analysis, debugging, automation, shell scripting, REST APIs and production support. He has built full-stack AI applications and worked on backend software engineering projects.
